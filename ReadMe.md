@@ -5,7 +5,7 @@
 - BSc Information Technology, with distinction (86.3% average), North-West University
 - Based in South Africa, working remotely
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?logo=vercel&logoColor=white)](https://personal-portfolio-nextjs-rouge.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?logo=vercel&logoColor=white)](https://arno-christie.duckdns.org)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arno-christie-5003a1209)
 [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:arno.christie@gmail.com)
 
